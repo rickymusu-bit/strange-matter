@@ -101,6 +101,22 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - Eventuali risorse economiche e loro funzione.
 
 ### 2.6 Dati astronomici e implementazione
+
+#### Algoritmo incrementale della mappa (proposta del progettista da validare)
+- Partire dal Sistema solare. Per ogni risultato possibile dei dadi, cercare nel catalogo gli oggetti entro il relativo guscio sferico, centrato sul nodo corrente, con raggio pari al risultato per il fattore di conversione (esempio 1.000 anni luce) e il margine di sicurezza previsto.
+- Selezionare alcuni candidati di ogni guscio, privilegiando la varietà delle categorie e l'interesse dei singoli oggetti; ripetere l'espansione dai nodi selezionati fino a raggiungere un numero target di corpi celesti.
+- Mantenere le coordinate astronomiche reali dei nodi catalogati; i nodi non catalogati possono essere generati proceduralmente secondo le regole già definite.
+
+#### Miglioramenti proposti, non ancora approvati
+- Usare una coda di espansione in ampiezza (BFS), identificativi univoci e riutilizzare i nodi già selezionati che ricadono in altri gusci. Calcolare tutti i collegamenti validi anche tra nodi già presenti, senza imporre una struttura ad albero.
+- Bilanciare i candidati considerando interesse scientifico/ludico, rarità rispetto alle quote desiderate, varietà locale e globale, distribuzione angolare e capacità di coprire altri gusci ancora vuoti. Dare priorità alla navigabilità rispetto all'aggiunta di nuovi nodi ridondanti.
+- Dopo il raggiungimento del target, verificare per ogni nodo e ogni esito ammesso il numero di destinazioni disponibili; correggere i nodi terminali mediante sostituzioni o aggiunte mirate, rispettando la regola che impedisce due salti consecutivi nel vuoto. Definire obiettivi numerici di copertura, numero di alternative e limite di nodi; verificare anche la raggiungibilità del Sistema solare e delle regioni di interesse in funzione delle future regole di ritorno.
+- Importare e normalizzare offline i cataloghi in coordinate cartesiane galattiche coerenti, in anni luce, conservando identificativi, provenienza e incertezze. Usare un indice spaziale (es. k-d tree) per le query nei gusci; non scaricare necessariamente l'intero catalogo Gaia e non interrogare servizi esterni durante la partita.
+- Trattare i pianeti appartenenti allo stesso sistema come destinazioni locali di un unico nodo di salto, per non confondere più oggetti pressoché coincidenti con alternative galattiche distinte.
+- Cataloghi candidati da verificare/importare: Gaia EDR3/DR3 con distanze Bailer-Jones (https://cdsarc.cds.unistra.fr/viz-bin/cat/I/352), NASA Exoplanet Archive (https://exoplanetarchive.ipac.caltech.edu/), ATNF Pulsar Catalogue (https://heasarc.gsfc.nasa.gov/W3Browse/all/atnfpulsar.html), Green e SNRcat per resti di supernova (https://www.mrao.cam.ac.uk/surveys/snrs/ e https://snrcat.physics.umanitoba.ca/), BlackCAT per buchi neri in binarie X (https://www.sc.eso.org/~jcorral/BlackCAT/), VizieR e SIMBAD per integrazione e identificazione. Verificare disponibilità e qualità delle distanze e condizioni di riutilizzo.
+- La fattibilità algoritmica è positiva; la copertura effettiva, soprattutto per le categorie rare, richiede un test sui dati reali. Nessun test di generazione è ancora stato eseguito.
+
+
 - Individuare i cataloghi astronomici adatti e verificare copertura, licenze, coordinate, distanze, incertezze e dati fisici disponibili. Non presumere che tutti gli oggetti della Via Lattea siano catalogati o che tutte le loro proprietà siano note.
 - Definire dimensioni del sottoinsieme, quote o pesi per categoria, criteri spaziali di selezione e se l'estrazione avvenga una volta sola oppure a ogni partita. La varietà ha priorità sulla rappresentatività statistica; calibrare congiuntamente la distribuzione spaziale, il fattore di conversione dei dadi e la tolleranza per ridurre la frequenza dei gusci vuoti. Definire un criterio quantitativo di copertura dei possibili esiti del dado e verificare la navigabilità anche ai margini della mappa e dalle posizioni nel vuoto; distinguere la riduzione probabilistica dei gusci vuoti dalla garanzia che due salti nel vuoto non possano verificarsi consecutivamente.
 - Chiarire l'inclusione dei quasar, proposti tra gli oggetti rari: sono nuclei galattici attivi extragalattici, non destinazioni interne alla Via Lattea. Chiarire anche se per supernove si intendano esplosioni attive, eventi storici o resti di supernova, distinguendo epoca del gioco e dati osservativi.
