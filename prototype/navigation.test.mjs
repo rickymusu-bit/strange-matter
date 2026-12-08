@@ -20,3 +20,15 @@ v=choose(v,v.options[0].id);assert.equal(v.lastVoid,true);assert.equal(v.turn,2)
 v=roll(v,8,()=>0.999);assert.ok(v.options.every(o=>o.kind==="procedural"));assert.equal(v.options.length,3);
 const id=v.options[0].id;v=choose(v,id);assert.equal(v.lastVoid,false);assert.equal(v.phase,"quiz");assert.ok(v.nodes.some(n=>n.id===id&&n.source==="procedural"));assert.equal(v.nodes.length,2);
 console.log("Navigation tests passed");
+
+// Regression for the actual catalog-based map used by the prototype.
+import {readFileSync} from 'node:fs';
+const fixture=JSON.parse(readFileSync(new URL('./map.json',import.meta.url),'utf8'));
+assert.equal(fixture.nodes.length,100);
+assert.equal(new Set(fixture.nodes.map(n=>n.id)).size,100);
+const counts=[0,0,0],adj=new Map();
+for(const n of fixture.nodes){const links=[];for(let f=1;f<=8;f++){const a=reachable(fixture.nodes,n.position,f*fixture.parameters.step,fixture.parameters.tolerance);counts[a.length===0?0:a.length<=5?1:2]++;links.push(...a.map(o=>o.id));}adj.set(n.id,links);}
+assert.deepEqual(counts,[1,784,15]);
+const seen=new Set(['sol']),queue=['sol'];for(let i=0;i<queue.length;i++)for(const next of adj.get(queue[i]))if(!seen.has(next)){seen.add(next);queue.push(next);}
+assert.equal(seen.size,fixture.nodes.length);
+console.log('Catalog fixture tests passed');
