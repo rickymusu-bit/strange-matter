@@ -45,9 +45,11 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 1. Il giocatore lancia un dado.
 2. Il risultato, moltiplicato per un fattore di conversione, determina il raggio nominale del salto quantistico, espresso in anni luce (esempio non definitivo: 1.000 anni luce per punto del dado).
 3. Le destinazioni selezionabili sono gli oggetti celesti situati approssimativamente alla distanza nominale dal punto di partenza del salto: un guscio sferico centrato sulla posizione attuale della navicella, con una tolleranza radiale dell'ordine delle centinaia di anni luce.
-4. Il giocatore sceglie una delle destinazioni raggiungibili, determinando la direzione del salto. Il motore quantistico percorre la distanza nominale; i motori convenzionali coprono lo scarto necessario a raggiungere l'oggetto.
+4. Il giocatore sceglie la direzione del salto sulla base degli indizi disponibili nel gioco, che dipendono dalle abilità della navicella. Quando sono disponibili destinazioni raggiungibili, la scelta conduce a una di esse; il motore quantistico percorre la distanza nominale e i motori convenzionali coprono lo scarto necessario a raggiungere l'oggetto.
 5. Una volta raggiunto il corpo celeste, il giocatore affronta una domanda di fisica. Solo una risposta corretta permette di esplorare il corpo celeste e ricavarne risorse.
-- Se il guscio sferico non contiene alcuna destinazione, la navicella finisce nel vuoto cosmico e il giocatore salta il turno. Non avviene alcuna esplorazione.
+- Se il guscio sferico non contiene alcuna destinazione, la navicella finisce nel vuoto cosmico nella direzione scelta dal giocatore. Il turno corrente termina senza esplorazione; non si perde il turno successivo.
+- Al turno successivo il giocatore lancia normalmente un dado e può effettuare un nuovo salto dalla posizione raggiunta nel vuoto, scegliendo in funzione del risultato e degli indizi disponibili.
+- Non sono ammessi due salti consecutivi nel vuoto cosmico per la stessa navicella. Il meccanismo che garantisce questa regola è ancora da definire.
 
 - Indicando con d il risultato del dado, k il fattore di conversione, R = k × d il raggio nominale, Δ la tolleranza e D la distanza reale di un oggetto dalla posizione di partenza, il criterio geometrico è |D − R| ≤ Δ.
 - Il motore deve supportare dadi virtuali con numeri di facce differenti (per esempio D4, D5, D6 e D8). Le modalità di accesso ai dadi non sono ancora stabilite.
@@ -56,7 +58,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 #### Esplorazione e potenziamenti
 - L'esplorazione di un corpo celeste permette di ottenere risorse.
 - Le risorse possono essere impiegate per costruire potenziamenti della navicella.
-- Eventuali potenziamenti per anticipare informazioni sulle destinazioni sono da armonizzare con il nuovo modello di navigazione (vedi sezione 2.3).
+- Gli indizi per la scelta della direzione dipendono dalle abilità della navicella; natura, dettaglio e modalità di acquisizione di tali abilità sono da definire.
 
 ## 2. Questioni da chiarire
 
@@ -74,11 +76,11 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 
 ### 2.3 Navigazione e autonomia
 - Come vengono selezionati, assegnati o sbloccati i diversi dadi? Calibrare il fattore di conversione (esempio non definitivo: 1.000 anni luce per punto) e la tolleranza radiale (ordine delle centinaia di anni luce) rispetto alla densità degli oggetti selezionati e alla durata desiderata della partita.
-- In caso di salto nel vuoto cosmico, stabilire come determinare la direzione e la posizione finale della navicella e da quale posizione riparte il salto successivo. Chiarire se saltare il turno significhi concludere il turno corrente senza esplorazione oppure saltare anche il turno successivo.
+- Definire il meccanismo che impedisce due salti consecutivi nel vuoto, anche quando il nuovo lancio genera un guscio senza oggetti selezionati. È stata proposta, ma non ancora confermata, una destinazione di ripiego (nana bruna o zona di asteroidi) in cui estrarre risorse, in alternativa al salto nel vuoto. Chiarire se il ripiego si applichi già al primo guscio vuoto o soltanto al successivo, se usi esclusivamente oggetti reali catalogati o ammetta elementi generati e se l'estrazione richieda la consueta risposta corretta.
 - La precedente possibilità di fermarsi lungo il viaggio, proseguire dopo un incontro o tornare indietro utilizzando il carburante residuo non è direttamente compatibile con un salto quantistico non interrompibile. Chiarire se e come queste possibilità sopravvivano attraverso i motori convenzionali o salti successivi.
 - Definire funzionamento, limiti e costi dei motori convenzionali; stabilire se la tolleranza sia simmetrica e se possa essere modificata dai potenziamenti.
 - Dopo una risposta errata termina il turno? L'esplorazione può essere ritentata in un turno successivo?
-- Quali informazioni sulle destinazioni nel guscio sono visibili prima della scelta e quali possono essere rivelate tramite potenziamenti? Armonizzare la precedente possibilità di sbirciare le tappe successive con il nuovo sistema.
+- Definire gli indizi associati alle direzioni, le abilità della navicella che li rendono disponibili e il grado di conoscenza delle destinazioni prima del salto. Armonizzare la precedente possibilità di sbirciare le tappe successive con il nuovo sistema.
 - Distinguere il catalogo reale sottostante dalle informazioni accessibili ai giocatori.
 
 ### 2.4 Esplorazione, risorse e potenziamenti
@@ -99,7 +101,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 
 ### 2.6 Dati astronomici e implementazione
 - Individuare i cataloghi astronomici adatti e verificare copertura, licenze, coordinate, distanze, incertezze e dati fisici disponibili. Non presumere che tutti gli oggetti della Via Lattea siano catalogati o che tutte le loro proprietà siano note.
-- Definire dimensioni del sottoinsieme, quote o pesi per categoria, criteri spaziali di selezione e se l'estrazione avvenga una volta sola oppure a ogni partita. La varietà ha priorità sulla rappresentatività statistica; calibrare congiuntamente la distribuzione spaziale, il fattore di conversione dei dadi e la tolleranza per ridurre la frequenza dei gusci vuoti. Definire un criterio quantitativo di copertura dei possibili esiti del dado e verificare la navigabilità anche ai margini della mappa.
+- Definire dimensioni del sottoinsieme, quote o pesi per categoria, criteri spaziali di selezione e se l'estrazione avvenga una volta sola oppure a ogni partita. La varietà ha priorità sulla rappresentatività statistica; calibrare congiuntamente la distribuzione spaziale, il fattore di conversione dei dadi e la tolleranza per ridurre la frequenza dei gusci vuoti. Definire un criterio quantitativo di copertura dei possibili esiti del dado e verificare la navigabilità anche ai margini della mappa e dalle posizioni nel vuoto; distinguere la riduzione probabilistica dei gusci vuoti dalla garanzia che due salti nel vuoto non possano verificarsi consecutivamente.
 - Chiarire l'inclusione dei quasar, proposti tra gli oggetti rari: sono nuclei galattici attivi extragalattici, non destinazioni interne alla Via Lattea. Chiarire anche se per supernove si intendano esplosioni attive, eventi storici o resti di supernova, distinguendo epoca del gioco e dati osservativi.
 - Definire scala della mappa e rappresentazione delle proprietà mancanti o incerte, distinguendo dati reali da elementi inventati per il gioco.
 - Definire le categorie di asset di base, i parametri grafici adattabili e la procedura di generazione delle varianti.
