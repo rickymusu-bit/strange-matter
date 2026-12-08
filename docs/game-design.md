@@ -29,7 +29,10 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - Per la rappresentazione grafica si producono in anticipo asset tridimensionali di base, poi adattati rapidamente per rappresentare lo specifico corpo celeste raggiunto.
 - La scelta dei cataloghi, dei dati utilizzabili e della rappresentazione delle proprietà ignote resta aperta.
 
-### 1.5 Fase di andata e ricerca
+### 1.5 Tecnologia confermata
+- Three.js è la libreria scelta per la rappresentazione grafica tridimensionale nel browser.
+
+### 1.6 Fase di andata e ricerca
 
 #### Turno e navigazione
 1. Il giocatore lancia un dado.
@@ -93,7 +96,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - Chiarire l'inclusione dei quasar, proposti tra gli oggetti rari: sono nuclei galattici attivi extragalattici, non destinazioni interne alla Via Lattea. Chiarire anche se per supernove si intendano esplosioni attive, eventi storici o resti di supernova, distinguendo epoca del gioco e dati osservativi.
 - Definire scala della mappa e rappresentazione delle proprietà mancanti o incerte, distinguendo dati reali da elementi inventati per il gioco.
 - Definire le categorie di asset di base, i parametri grafici adattabili e la procedura di generazione delle varianti.
-- Motore grafico, architettura multiplayer e stack tecnologico non ancora approvati.
+- Architettura multiplayer e resto dello stack tecnologico non ancora approvati; Three.js è già confermato per la grafica 3D.
 
 ## 3. Metodo di progettazione
 
