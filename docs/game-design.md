@@ -22,6 +22,9 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 
 ### 1.4 Mappa galattica
 - La mappa deve basarsi su un database di oggetti celesti reali della Via Lattea, utilizzandone identità e posizioni astronomiche reali.
+- La mappa contiene un ampio sottoinsieme degli oggetti catalogati, molto più piccolo del totale; non si intende riprodurre tutti gli oggetti della Via Lattea.
+- La selezione è intenzionalmente non rappresentativa delle abbondanze astronomiche: privilegia la varietà delle destinazioni. Gli esopianeti devono essere favoriti rispetto alle stelle ordinarie; categorie rare o peculiari, come buchi neri, pulsar e supernove, devono essere fortemente sovrarappresentate rispetto alla loro frequenza naturale.
+- La selezione deve mantenere le posizioni astronomiche reali degli oggetti scelti.
 - La navigazione si svolge lungo direzioni scelte dai giocatori, con possibilità di incontrare più corpi celesti durante uno stesso viaggio.
 - Per la rappresentazione grafica si producono in anticipo asset tridimensionali di base, poi adattati rapidamente per rappresentare lo specifico corpo celeste raggiunto.
 - La scelta dei cataloghi, dei dati utilizzabili e della rappresentazione delle proprietà ignote resta aperta.
@@ -86,7 +89,9 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 
 ### 2.6 Dati astronomici e implementazione
 - Individuare i cataloghi astronomici adatti e verificare copertura, licenze, coordinate, distanze, incertezze e dati fisici disponibili. Non presumere che tutti gli oggetti della Via Lattea siano catalogati o che tutte le loro proprietà siano note.
-- Definire criteri di selezione degli oggetti, scala della mappa e rappresentazione delle proprietà mancanti o incerte, distinguendo dati reali da elementi inventati per il gioco.
+- Definire dimensioni del sottoinsieme, quote o pesi per categoria, criteri spaziali di selezione e se l'estrazione avvenga una volta sola oppure a ogni partita. La varietà ha priorità sulla rappresentatività statistica; verificare la percorribilità della mappa risultante con le autonomie disponibili.
+- Chiarire l'inclusione dei quasar, proposti tra gli oggetti rari: sono nuclei galattici attivi extragalattici, non destinazioni interne alla Via Lattea. Chiarire anche se per supernove si intendano esplosioni attive, eventi storici o resti di supernova, distinguendo epoca del gioco e dati osservativi.
+- Definire scala della mappa e rappresentazione delle proprietà mancanti o incerte, distinguendo dati reali da elementi inventati per il gioco.
 - Definire le categorie di asset di base, i parametri grafici adattabili e la procedura di generazione delle varianti.
 - Motore grafico, architettura multiplayer e stack tecnologico non ancora approvati.
 
