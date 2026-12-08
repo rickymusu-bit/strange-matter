@@ -33,7 +33,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 
 #### Turno e navigazione
 1. Il giocatore lancia un dado.
-2. Il risultato determina la distanza massima percorribile nel turno, espressa in anni luce. Tale autonomia rappresenta il carburante disponibile per il viaggio.
+2. Il risultato, moltiplicato per un fattore di conversione, determina la distanza massima percorribile nel turno, espressa in anni luce. Tale autonomia rappresenta il carburante disponibile per il viaggio. Il fattore non deve necessariamente essere unitario: ad esempio, 1.000 anni luce per punto del dado. Il valore esatto non è ancora stabilito.
 3. Il giocatore sceglie una direzione e inizia il viaggio.
 4. Prima di esaurire l'autonomia può incontrare uno o più corpi celesti. A ciascun incontro può decidere se fermarsi oppure proseguire.
 5. In determinate circostanze o grazie a potenziamenti della navicella è possibile sbirciare le tappe successive prima di decidere.
@@ -65,7 +65,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 ### 2.3 Navigazione e autonomia
 - Come si sceglie una direzione nello spazio tridimensionale? Le direzioni corrispondono a collegamenti tra corpi celesti, a rotte predefinite o a navigazione libera?
 - Come si determina quali corpi celesti vengono incontrati lungo una direzione scelta? In uno spazio tridimensionale continuo non è garantito che una direzione arbitraria passi per la posizione di un oggetto astronomico.
-- Come vengono selezionati, assegnati o sbloccati i diversi dadi e come si converte il risultato in anni luce?
+- Come vengono selezionati, assegnati o sbloccati i diversi dadi? Calibrare il fattore di conversione (esempio non definitivo: 1.000 anni luce per punto) rispetto alla densità degli oggetti selezionati e alla durata desiderata della partita.
 - Che cosa succede se non si incontra alcun corpo celeste entro l'autonomia? È possibile concludere un turno nello spazio interstellare?
 - Il carburante non usato si perde a fine turno, si conserva oppure si gestisce in altro modo?
 - Dopo una risposta errata è possibile ripartire utilizzando l'autonomia residua oppure termina il turno? L'esplorazione può essere ritentata in un turno successivo?
@@ -89,7 +89,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 
 ### 2.6 Dati astronomici e implementazione
 - Individuare i cataloghi astronomici adatti e verificare copertura, licenze, coordinate, distanze, incertezze e dati fisici disponibili. Non presumere che tutti gli oggetti della Via Lattea siano catalogati o che tutte le loro proprietà siano note.
-- Definire dimensioni del sottoinsieme, quote o pesi per categoria, criteri spaziali di selezione e se l'estrazione avvenga una volta sola oppure a ogni partita. La varietà ha priorità sulla rappresentatività statistica; verificare la percorribilità della mappa risultante con le autonomie disponibili.
+- Definire dimensioni del sottoinsieme, quote o pesi per categoria, criteri spaziali di selezione e se l'estrazione avvenga una volta sola oppure a ogni partita. La varietà ha priorità sulla rappresentatività statistica; calibrare congiuntamente la distribuzione spaziale e il fattore di conversione dei dadi per garantire la percorribilità della mappa.
 - Chiarire l'inclusione dei quasar, proposti tra gli oggetti rari: sono nuclei galattici attivi extragalattici, non destinazioni interne alla Via Lattea. Chiarire anche se per supernove si intendano esplosioni attive, eventi storici o resti di supernova, distinguendo epoca del gioco e dati osservativi.
 - Definire scala della mappa e rappresentazione delle proprietà mancanti o incerte, distinguendo dati reali da elementi inventati per il gioco.
 - Definire le categorie di asset di base, i parametri grafici adattabili e la procedura di generazione delle varianti.
