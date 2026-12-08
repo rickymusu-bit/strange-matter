@@ -1,0 +1,1229 @@
+{
+  "parameters": {
+    "step": 1000,
+    "tolerance": 225,
+    "seed": 2
+  },
+  "metrics": {
+    "empty": 1,
+    "over": 15,
+    "acceptable": 784,
+    "emptyPct": 0.00125,
+    "overPct": 0.01875,
+    "acceptablePct": 0.98,
+    "mean": 2.925,
+    "max": 9,
+    "full": 0.99,
+    "mixed": 0.63125,
+    "angularSpread": 0.8030168304308758,
+    "categoryLoss": 16.799999999999997,
+    "star": 15,
+    "planet": 34,
+    "pulsar": 33,
+    "bh": 6,
+    "snr": 11,
+    "excess": 26
+  },
+  "nodes": [
+    {
+      "id": "sol",
+      "name": "Sistema solare",
+      "type": "sol",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "source": "origine",
+      "detail": ""
+    },
+    {
+      "id": "n1",
+      "name": "OGLE-TR-182",
+      "type": "planet",
+      "position": [
+        2911.55577,
+        -7621.94033,
+        -89.81602
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n2",
+      "name": "HYG 20372",
+      "type": "star",
+      "position": [
+        -540.37465,
+        -138.40227,
+        -360.68434
+      ],
+      "source": "HYG v3",
+      "detail": "K0"
+    },
+    {
+      "id": "n3",
+      "name": "Kepler-1642",
+      "type": "planet",
+      "position": [
+        283.4903,
+        1303.06425,
+        209.30886
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n4",
+      "name": "HYG 100667",
+      "type": "star",
+      "position": [
+        164.8002,
+        878.03057,
+        19.62129
+      ],
+      "source": "HYG v3",
+      "detail": "A0"
+    },
+    {
+      "id": "n5",
+      "name": "G78.2+2.1",
+      "type": "snr",
+      "position": [
+        1399.70921,
+        6700.03011,
+        250.98287
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n6",
+      "name": "KMT-2021-BLG-2478L",
+      "type": "planet",
+      "position": [
+        9677.27892,
+        195.02357,
+        -383.37454
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n7",
+      "name": "Kepler-1631",
+      "type": "planet",
+      "position": [
+        943.64177,
+        4078.61775,
+        786.32643
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n8",
+      "name": "J1159-7910",
+      "type": "pulsar",
+      "position": [
+        2543.28681,
+        -4332.88422,
+        -1493.0889
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n9",
+      "name": "Kepler-1691",
+      "type": "planet",
+      "position": [
+        1254.76583,
+        3790.64338,
+        1073.01066
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n10",
+      "name": "KMT-2018-BLG-0029L",
+      "type": "planet",
+      "position": [
+        11017.69192,
+        -17.35848,
+        374.62579
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n11",
+      "name": "Kepler-107",
+      "type": "planet",
+      "position": [
+        242.15204,
+        1665.19369,
+        334.17878
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n12",
+      "name": "HYG 806",
+      "type": "star",
+      "position": [
+        -174.89826,
+        375.129,
+        -140.84893
+      ],
+      "source": "HYG v3",
+      "detail": "G5"
+    },
+    {
+      "id": "n13",
+      "name": "Kepler-1617",
+      "type": "planet",
+      "position": [
+        617.41668,
+        2747.56336,
+        808.67739
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n14",
+      "name": "HYG 40175",
+      "type": "star",
+      "position": [
+        383.86682,
+        -3056.66466,
+        -856.82219
+      ],
+      "source": "HYG v3",
+      "detail": "Fp"
+    },
+    {
+      "id": "n15",
+      "name": "Cyg X-1",
+      "type": "bh",
+      "position": [
+        1938.70778,
+        5739.20739,
+        324.58021
+      ],
+      "source": "Olivera-Nieto et al. 2026",
+      "detail": "A"
+    },
+    {
+      "id": "n16",
+      "name": "J1826-1419",
+      "type": "pulsar",
+      "position": [
+        10091.3194,
+        3162.09238,
+        -210.78683
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n17",
+      "name": "HYG 60580",
+      "type": "star",
+      "position": [
+        -147.48154,
+        133.08417,
+        646.85636
+      ],
+      "source": "HYG v3",
+      "detail": "G0"
+    },
+    {
+      "id": "n18",
+      "name": "G309.2-0.6",
+      "type": "snr",
+      "position": [
+        5771.6077,
+        -7076.69021,
+        -95.63219
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n19",
+      "name": "Kepler-938",
+      "type": "planet",
+      "position": [
+        661.18561,
+        3712.67801,
+        801.49976
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n20",
+      "name": "J1154-6250",
+      "type": "pulsar",
+      "position": [
+        1973.88493,
+        -3964.69468,
+        -52.66443
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n21",
+      "name": "HYG 40860",
+      "type": "star",
+      "position": [
+        -337.82565,
+        -1396.39406,
+        -19.53852
+      ],
+      "source": "HYG v3",
+      "detail": "K1III"
+    },
+    {
+      "id": "n22",
+      "name": "HYG 60758",
+      "type": "star",
+      "position": [
+        1512.32435,
+        -2606.86592,
+        193.13443
+      ],
+      "source": "HYG v3",
+      "detail": "F0/F2II"
+    },
+    {
+      "id": "n23",
+      "name": "J1611-5209",
+      "type": "pulsar",
+      "position": [
+        8405.82967,
+        -4674.17917,
+        -80.92854
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n24",
+      "name": "G296.5+10.0",
+      "type": "snr",
+      "position": [
+        3009.70246,
+        -6036.52925,
+        1189.3643
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n25",
+      "name": "J1055-6236",
+      "type": "pulsar",
+      "position": [
+        2106.38541,
+        -5761.95532,
+        -285.04095
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n26",
+      "name": "G67.6+0.9",
+      "type": "snr",
+      "position": [
+        2485.46113,
+        6030.1807,
+        102.46072
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n27",
+      "name": "G279.0+1.1",
+      "type": "snr",
+      "position": [
+        1377.34119,
+        -8696.19002,
+        169.05675
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n28",
+      "name": "J0857-4424",
+      "type": "pulsar",
+      "position": [
+        -731.82263,
+        -9210.02031,
+        132.48381
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n29",
+      "name": "J1741-2733",
+      "type": "pulsar",
+      "position": [
+        10018.33579,
+        111.2319,
+        276.71584
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n30",
+      "name": "Kepler-40",
+      "type": "planet",
+      "position": [
+        1148.62678,
+        7288.97682,
+        1439.00003
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n31",
+      "name": "J1151-6108",
+      "type": "pulsar",
+      "position": [
+        3146.89146,
+        -6505.56548,
+        114.62501
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n32",
+      "name": "Kepler-1622",
+      "type": "planet",
+      "position": [
+        378.32034,
+        2522.95671,
+        489.80335
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n33",
+      "name": "NGTS-12",
+      "type": "planet",
+      "position": [
+        407.71495,
+        -1251.67109,
+        622.34037
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n34",
+      "name": "Kepler-1640",
+      "type": "planet",
+      "position": [
+        1620.76757,
+        5762.30385,
+        981.17431
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n35",
+      "name": "Kepler-1633",
+      "type": "planet",
+      "position": [
+        845.18211,
+        3408.15582,
+        945.06738
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n36",
+      "name": "HYG 40558",
+      "type": "star",
+      "position": [
+        -337.11469,
+        -1287.69558,
+        -20.44352
+      ],
+      "source": "HYG v3",
+      "detail": "A0IV"
+    },
+    {
+      "id": "n37",
+      "name": "Kepler-1764",
+      "type": "planet",
+      "position": [
+        1320.88059,
+        4774.92303,
+        874.78538
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n38",
+      "name": "GS 2000+25",
+      "type": "bh",
+      "position": [
+        3942.32672,
+        7860.98973,
+        -460.72804
+      ],
+      "source": "Olivera-Nieto et al. 2026",
+      "detail": "A"
+    },
+    {
+      "id": "n39",
+      "name": "V404 Cyg",
+      "type": "bh",
+      "position": [
+        2262.08024,
+        7454.26896,
+        -284.41878
+      ],
+      "source": "Olivera-Nieto et al. 2026",
+      "detail": "A"
+    },
+    {
+      "id": "n40",
+      "name": "J1901-0906",
+      "type": "pulsar",
+      "position": [
+        8425.81797,
+        4105.69224,
+        -1058.13383
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n41",
+      "name": "J1809-1917",
+      "type": "pulsar",
+      "position": [
+        10459.57047,
+        2051.02718,
+        14.94373
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n42",
+      "name": "Kepler-35",
+      "type": "planet",
+      "position": [
+        1053.35279,
+        5706.33545,
+        1237.98766
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n43",
+      "name": "J1210-5559",
+      "type": "pulsar",
+      "position": [
+        3506.44006,
+        -6841.66843,
+        865.24594
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n44",
+      "name": "J0837-4135",
+      "type": "pulsar",
+      "position": [
+        -773.43335,
+        -4830.73156,
+        -28.70763
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_A"
+    },
+    {
+      "id": "n45",
+      "name": "J0905-5127",
+      "type": "pulsar",
+      "position": [
+        123.4503,
+        -4330.73423,
+        -216.00658
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n46",
+      "name": "Kepler-355",
+      "type": "planet",
+      "position": [
+        1292.80954,
+        4298.95586,
+        1291.07537
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n47",
+      "name": "Kepler-443",
+      "type": "planet",
+      "position": [
+        394.31024,
+        2471.53549,
+        763.48881
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n48",
+      "name": "Kepler-987",
+      "type": "planet",
+      "position": [
+        624.4709,
+        2811.74295,
+        770.28668
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n49",
+      "name": "Kepler-1821",
+      "type": "planet",
+      "position": [
+        332.57172,
+        2514.79042,
+        606.85925
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n50",
+      "name": "Kepler-357",
+      "type": "planet",
+      "position": [
+        527.92198,
+        2124.41184,
+        501.8863
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n51",
+      "name": "HYG 100325",
+      "type": "star",
+      "position": [
+        22.5844,
+        2091.21845,
+        334.33304
+      ],
+      "source": "HYG v3",
+      "detail": "B9.5III"
+    },
+    {
+      "id": "n52",
+      "name": "Kepler-1758",
+      "type": "planet",
+      "position": [
+        1359.64339,
+        4962.41291,
+        604.5028
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n53",
+      "name": "J1326-5859",
+      "type": "pulsar",
+      "position": [
+        5945.49326,
+        -7747.32193,
+        608.33832
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_A"
+    },
+    {
+      "id": "n54",
+      "name": "J1535-5848",
+      "type": "pulsar",
+      "position": [
+        7711.36113,
+        -5853.83208,
+        -406.81188
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n55",
+      "name": "MAXI J1348-630",
+      "type": "bh",
+      "position": [
+        4540.45018,
+        -5554.46288,
+        -138.12558
+      ],
+      "source": "Olivera-Nieto et al. 2026",
+      "detail": "A"
+    },
+    {
+      "id": "n56",
+      "name": "G315.4-2.3",
+      "type": "snr",
+      "position": [
+        5104.97856,
+        -5034.19265,
+        -287.96295
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n57",
+      "name": "HYG 60684",
+      "type": "star",
+      "position": [
+        968.73913,
+        -1695.21094,
+        219.59962
+      ],
+      "source": "HYG v3",
+      "detail": "A3/A4IV/V"
+    },
+    {
+      "id": "n58",
+      "name": "OGLE-TR-111",
+      "type": "planet",
+      "position": [
+        1149.94341,
+        -3287.56314,
+        -103.72169
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n59",
+      "name": "Kepler-1621",
+      "type": "planet",
+      "position": [
+        1090.3342,
+        5145.13796,
+        812.29559
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n60",
+      "name": "J1709-4429",
+      "type": "pulsar",
+      "position": [
+        8104.8284,
+        -2462.76469,
+        -397.36188
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_A"
+    },
+    {
+      "id": "n61",
+      "name": "HYG 60384",
+      "type": "star",
+      "position": [
+        1221.59333,
+        -2102.60652,
+        -105.41455
+      ],
+      "source": "HYG v3",
+      "detail": "B1Iab"
+    },
+    {
+      "id": "n62",
+      "name": "Kepler-1637",
+      "type": "planet",
+      "position": [
+        372.32609,
+        1695.15433,
+        640.31905
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n63",
+      "name": "J1143-5158",
+      "type": "pulsar",
+      "position": [
+        2936.26612,
+        -7129.98461,
+        1289.24345
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n64",
+      "name": "J1227-4853",
+      "type": "pulsar",
+      "position": [
+        1908.22992,
+        -3447.44535,
+        967.53131
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n65",
+      "name": "J0922-4949",
+      "type": "pulsar",
+      "position": [
+        343.41928,
+        -8792.95092,
+        24.5286
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n66",
+      "name": "HD 56414",
+      "type": "planet",
+      "position": [
+        139.43993,
+        -802.75122,
+        -352.74396
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n67",
+      "name": "HYG 401",
+      "type": "star",
+      "position": [
+        -513.63722,
+        1033.221,
+        -125.89673
+      ],
+      "source": "HYG v3",
+      "detail": "K5"
+    },
+    {
+      "id": "n68",
+      "name": "J1056-7117",
+      "type": "pulsar",
+      "position": [
+        2198.88164,
+        -4954.42871,
+        -1000.55033
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n69",
+      "name": "J1537-5153",
+      "type": "pulsar",
+      "position": [
+        7502.76443,
+        -4856.07162,
+        473.91333
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n70",
+      "name": "Kepler-1131",
+      "type": "planet",
+      "position": [
+        442.84921,
+        3251.64569,
+        729.13908
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n71",
+      "name": "J1937+2544",
+      "type": "pulsar",
+      "position": [
+        4556.37533,
+        8164.76165,
+        370.59221
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n72",
+      "name": "Kepler-1125",
+      "type": "planet",
+      "position": [
+        1731.14721,
+        6250.64307,
+        985.17918
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n73",
+      "name": "J1938+14",
+      "type": "pulsar",
+      "position": [
+        5172.92287,
+        6468.92379,
+        -490.79955
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n74",
+      "name": "G66.0+0.0",
+      "type": "snr",
+      "position": [
+        3051.17072,
+        6853.04164,
+        0
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n75",
+      "name": "HYG 100405",
+      "type": "star",
+      "position": [
+        25.69835,
+        1305.37534,
+        197.42055
+      ],
+      "source": "HYG v3",
+      "detail": "A0"
+    },
+    {
+      "id": "n76",
+      "name": "Kepler-1799",
+      "type": "planet",
+      "position": [
+        935.20075,
+        6942.8012,
+        2236.37748
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n77",
+      "name": "HYG 40086",
+      "type": "star",
+      "position": [
+        -438.1246,
+        -2646.42716,
+        -264.97734
+      ],
+      "source": "HYG v3",
+      "detail": "K2/K3III:"
+    },
+    {
+      "id": "n78",
+      "name": "BD+55 362",
+      "type": "planet",
+      "position": [
+        -107.45241,
+        132.54299,
+        -16.87018
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n79",
+      "name": "Kepler-1717",
+      "type": "planet",
+      "position": [
+        424.91844,
+        3178.68224,
+        735.5482
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n80",
+      "name": "J1604-4909",
+      "type": "pulsar",
+      "position": [
+        9291.91543,
+        -4909.07231,
+        448.11947
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n81",
+      "name": "Kepler-1673",
+      "type": "planet",
+      "position": [
+        430.38562,
+        2210.3706,
+        744.50968
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n82",
+      "name": "J1002-5559",
+      "type": "pulsar",
+      "position": [
+        2016.87208,
+        -10472.44503,
+        -93.65796
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n83",
+      "name": "J1042-5521",
+      "type": "pulsar",
+      "position": [
+        2380.4926,
+        -8766.58461,
+        475.80976
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n84",
+      "name": "J1017-5621",
+      "type": "pulsar",
+      "position": [
+        2525.12958,
+        -11175.94013,
+        68.1545
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n85",
+      "name": "J1016-5819",
+      "type": "pulsar",
+      "position": [
+        1998.91593,
+        -8195.00502,
+        -200.65379
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n86",
+      "name": "J1921+1929",
+      "type": "pulsar",
+      "position": [
+        4704.452,
+        6385.50336,
+        339.7591
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n87",
+      "name": "J1056-5709",
+      "type": "pulsar",
+      "position": [
+        3056.32419,
+        -9499.19821,
+        402.76767
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n88",
+      "name": "G326.3-1.8",
+      "type": "snr",
+      "position": [
+        9492.45274,
+        -6330.67902,
+        -358.56826
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n89",
+      "name": "HYG 40506",
+      "type": "star",
+      "position": [
+        24.25922,
+        -429.2787,
+        -96.91718
+      ],
+      "source": "HYG v3",
+      "detail": "A0V"
+    },
+    {
+      "id": "n90",
+      "name": "G312.4-0.4",
+      "type": "snr",
+      "position": [
+        7697.28435,
+        -8429.60197,
+        -79.6943
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n91",
+      "name": "J1434-5943",
+      "type": "pulsar",
+      "position": [
+        7490.32975,
+        -7323.50108,
+        102.99061
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n92",
+      "name": "G323.7-1.0",
+      "type": "snr",
+      "position": [
+        9198.64086,
+        -6757.07347,
+        -199.22725
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n93",
+      "name": "J1538-5438",
+      "type": "pulsar",
+      "position": [
+        8559.14824,
+        -5850.78379,
+        122.82856
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n94",
+      "name": "GRO J1655-40",
+      "type": "bh",
+      "position": [
+        10071.25128,
+        -2701.97507,
+        447.24766
+      ],
+      "source": "Olivera-Nieto et al. 2026",
+      "detail": "A"
+    },
+    {
+      "id": "n95",
+      "name": "J1725-3853",
+      "type": "pulsar",
+      "position": [
+        10066.72826,
+        -1889.09226,
+        -331.90123
+      ],
+      "source": "ATNF 1.64",
+      "detail": "DIST_DM"
+    },
+    {
+      "id": "n96",
+      "name": "MOA-2009-BLG-266L",
+      "type": "planet",
+      "position": [
+        9859.17291,
+        -850.43144,
+        -619.29368
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    },
+    {
+      "id": "n97",
+      "name": "G318.2+0.1",
+      "type": "snr",
+      "position": [
+        6564.8097,
+        -5869.6173,
+        15.36973
+      ],
+      "source": "Ranasinghe & Leahy 2022 Table 1",
+      "detail": ""
+    },
+    {
+      "id": "n98",
+      "name": "XTE J1650-500",
+      "type": "bh",
+      "position": [
+        7775.60066,
+        -3345.80723,
+        -506.91041
+      ],
+      "source": "Olivera-Nieto et al. 2026",
+      "detail": "A"
+    },
+    {
+      "id": "n99",
+      "name": "OGLE-TR-132",
+      "type": "planet",
+      "position": [
+        2160.71345,
+        -6192.66282,
+        -268.3805
+      ],
+      "source": "NASA snapshot",
+      "detail": ""
+    }
+  ]
+}
