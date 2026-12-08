@@ -25,6 +25,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - La mappa contiene un ampio sottoinsieme degli oggetti catalogati, molto più piccolo del totale; non si intende riprodurre tutti gli oggetti della Via Lattea.
 - La selezione è intenzionalmente non rappresentativa delle abbondanze astronomiche: privilegia la varietà delle destinazioni. Gli esopianeti devono essere favoriti rispetto alle stelle ordinarie; categorie rare o peculiari, come buchi neri, pulsar e supernove, devono essere fortemente sovrarappresentate rispetto alla loro frequenza naturale.
 - La selezione deve mantenere le posizioni astronomiche reali degli oggetti scelti.
+- Il sottoinsieme deve essere selezionato anche in funzione della navigabilità: ridurre la probabilità che un guscio sferico corrispondente a un possibile lancio del dado sia privo di destinazioni, senza alterare le posizioni reali degli oggetti.
 - La navigazione si svolge mediante salti quantistici verso destinazioni poste in un guscio sferico, definito dal risultato del dado e centrato sulla posizione attuale della navicella.
 - Per la rappresentazione grafica si producono in anticipo asset tridimensionali di base, poi adattati rapidamente per rappresentare lo specifico corpo celeste raggiunto.
 - La scelta dei cataloghi, dei dati utilizzabili e della rappresentazione delle proprietà ignote resta aperta.
@@ -46,6 +47,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 3. Le destinazioni selezionabili sono gli oggetti celesti situati approssimativamente alla distanza nominale dal punto di partenza del salto: un guscio sferico centrato sulla posizione attuale della navicella, con una tolleranza radiale dell'ordine delle centinaia di anni luce.
 4. Il giocatore sceglie una delle destinazioni raggiungibili, determinando la direzione del salto. Il motore quantistico percorre la distanza nominale; i motori convenzionali coprono lo scarto necessario a raggiungere l'oggetto.
 5. Una volta raggiunto il corpo celeste, il giocatore affronta una domanda di fisica. Solo una risposta corretta permette di esplorare il corpo celeste e ricavarne risorse.
+- Se il guscio sferico non contiene alcuna destinazione, la navicella finisce nel vuoto cosmico e il giocatore salta il turno. Non avviene alcuna esplorazione.
 
 - Indicando con d il risultato del dado, k il fattore di conversione, R = k × d il raggio nominale, Δ la tolleranza e D la distanza reale di un oggetto dalla posizione di partenza, il criterio geometrico è |D − R| ≤ Δ.
 - Il motore deve supportare dadi virtuali con numeri di facce differenti (per esempio D4, D5, D6 e D8). Le modalità di accesso ai dadi non sono ancora stabilite.
@@ -72,7 +74,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 
 ### 2.3 Navigazione e autonomia
 - Come vengono selezionati, assegnati o sbloccati i diversi dadi? Calibrare il fattore di conversione (esempio non definitivo: 1.000 anni luce per punto) e la tolleranza radiale (ordine delle centinaia di anni luce) rispetto alla densità degli oggetti selezionati e alla durata desiderata della partita.
-- Come gestire un guscio sferico privo di destinazioni, anche ai margini della galassia?
+- In caso di salto nel vuoto cosmico, stabilire come determinare la direzione e la posizione finale della navicella e da quale posizione riparte il salto successivo. Chiarire se saltare il turno significhi concludere il turno corrente senza esplorazione oppure saltare anche il turno successivo.
 - La precedente possibilità di fermarsi lungo il viaggio, proseguire dopo un incontro o tornare indietro utilizzando il carburante residuo non è direttamente compatibile con un salto quantistico non interrompibile. Chiarire se e come queste possibilità sopravvivano attraverso i motori convenzionali o salti successivi.
 - Definire funzionamento, limiti e costi dei motori convenzionali; stabilire se la tolleranza sia simmetrica e se possa essere modificata dai potenziamenti.
 - Dopo una risposta errata termina il turno? L'esplorazione può essere ritentata in un turno successivo?
@@ -97,7 +99,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 
 ### 2.6 Dati astronomici e implementazione
 - Individuare i cataloghi astronomici adatti e verificare copertura, licenze, coordinate, distanze, incertezze e dati fisici disponibili. Non presumere che tutti gli oggetti della Via Lattea siano catalogati o che tutte le loro proprietà siano note.
-- Definire dimensioni del sottoinsieme, quote o pesi per categoria, criteri spaziali di selezione e se l'estrazione avvenga una volta sola oppure a ogni partita. La varietà ha priorità sulla rappresentatività statistica; calibrare congiuntamente la distribuzione spaziale e il fattore di conversione dei dadi per garantire la percorribilità della mappa.
+- Definire dimensioni del sottoinsieme, quote o pesi per categoria, criteri spaziali di selezione e se l'estrazione avvenga una volta sola oppure a ogni partita. La varietà ha priorità sulla rappresentatività statistica; calibrare congiuntamente la distribuzione spaziale, il fattore di conversione dei dadi e la tolleranza per ridurre la frequenza dei gusci vuoti. Definire un criterio quantitativo di copertura dei possibili esiti del dado e verificare la navigabilità anche ai margini della mappa.
 - Chiarire l'inclusione dei quasar, proposti tra gli oggetti rari: sono nuclei galattici attivi extragalattici, non destinazioni interne alla Via Lattea. Chiarire anche se per supernove si intendano esplosioni attive, eventi storici o resti di supernova, distinguendo epoca del gioco e dati osservativi.
 - Definire scala della mappa e rappresentazione delle proprietà mancanti o incerte, distinguendo dati reali da elementi inventati per il gioco.
 - Definire le categorie di asset di base, i parametri grafici adattabili e la procedura di generazione delle varianti.
