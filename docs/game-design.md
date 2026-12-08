@@ -27,6 +27,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - La selezione deve mantenere le posizioni astronomiche reali degli oggetti scelti.
 - Nelle zone prive di destinazioni catalogate è possibile introdurre oggetti non catalogati, generati proceduralmente e appartenenti a categorie astronomiche fisicamente plausibili ma difficili da osservare o identificare a distanza. Le loro posizioni e proprietà individuali sono inventate per il gioco, non dati osservativi. Esempi indicati dal progettista: pianeti erranti (FFP, free-floating planets) e asteroidi interstellari.
 - Il sottoinsieme deve essere selezionato anche in funzione della navigabilità: ridurre la probabilità che un guscio sferico corrispondente a un possibile lancio del dado sia privo di destinazioni, senza alterare le posizioni reali degli oggetti.
+- Il numero di alternative disponibili per ogni lancio dovrebbe idealmente essere intorno a cinque; non è un limite rigido. Il criterio riguarda le singole combinazioni nodo-esito, non soltanto la media globale.
 - La navigazione si svolge mediante salti quantistici verso destinazioni poste in un guscio sferico, definito dal risultato del dado e centrato sulla posizione attuale della navicella.
 - Per la rappresentazione grafica si producono in anticipo asset tridimensionali di base, poi adattati rapidamente per rappresentare lo specifico corpo celeste raggiunto.
 - La scelta dei cataloghi, dei dati utilizzabili e della rappresentazione delle proprietà ignote resta aperta.
