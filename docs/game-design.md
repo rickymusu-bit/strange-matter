@@ -25,7 +25,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - La mappa contiene un ampio sottoinsieme degli oggetti catalogati, molto più piccolo del totale; non si intende riprodurre tutti gli oggetti della Via Lattea.
 - La selezione è intenzionalmente non rappresentativa delle abbondanze astronomiche: privilegia la varietà delle destinazioni. Gli esopianeti devono essere favoriti rispetto alle stelle ordinarie; categorie rare o peculiari, come buchi neri, pulsar e supernove, devono essere fortemente sovrarappresentate rispetto alla loro frequenza naturale.
 - La selezione deve mantenere le posizioni astronomiche reali degli oggetti scelti.
-- La navigazione si svolge lungo direzioni scelte dai giocatori, con possibilità di incontrare più corpi celesti durante uno stesso viaggio.
+- La navigazione si svolge mediante salti quantistici verso destinazioni poste in un guscio sferico, definito dal risultato del dado e centrato sulla posizione attuale della navicella.
 - Per la rappresentazione grafica si producono in anticipo asset tridimensionali di base, poi adattati rapidamente per rappresentare lo specifico corpo celeste raggiunto.
 - La scelta dei cataloghi, dei dati utilizzabili e della rappresentazione delle proprietà ignote resta aperta.
 
@@ -34,22 +34,27 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 
 ### 1.6 Fase di andata e ricerca
 
+#### Motore a entanglement quantistico (ambientazione)
+- Le navicelle dispongono di uno speciale motore in entanglement quantistico con i dadi. Nel racconto del gioco, il lancio del dado costituisce una misurazione quantistica che determina la ramificazione in un universo parallelo nel quale il motore dispone dell'autonomia corrispondente al risultato.
+- Questa è una tecnologia immaginaria di fantascienza soft, da descrivere nella guida del gioco senza presentarla come una conseguenza accertata della fisica reale.
+- Una volta attivato, il motore quantistico non può essere fermato prima di aver completato il salto.
+- I motori convenzionali della navicella consentono di coprire lo scarto residuo, dell'ordine delle centinaia di anni luce, tra il punto di arrivo del salto e un corpo celeste.
+
 #### Turno e navigazione
 1. Il giocatore lancia un dado.
-2. Il risultato, moltiplicato per un fattore di conversione, determina la distanza massima percorribile nel turno, espressa in anni luce. Tale autonomia rappresenta il carburante disponibile per il viaggio. Il fattore non deve necessariamente essere unitario: ad esempio, 1.000 anni luce per punto del dado. Il valore esatto non è ancora stabilito.
-3. Il giocatore sceglie una direzione e inizia il viaggio.
-4. Prima di esaurire l'autonomia può incontrare uno o più corpi celesti. A ciascun incontro può decidere se fermarsi oppure proseguire.
-5. In determinate circostanze o grazie a potenziamenti della navicella è possibile sbirciare le tappe successive prima di decidere.
-6. È possibile tornare indietro, consumando carburante anche per il tragitto a ritroso.
-7. Una volta scelto il corpo celeste, il giocatore affronta una domanda di fisica. Solo una risposta corretta permette di esplorare il corpo celeste e ricavarne risorse.
+2. Il risultato, moltiplicato per un fattore di conversione, determina il raggio nominale del salto quantistico, espresso in anni luce (esempio non definitivo: 1.000 anni luce per punto del dado).
+3. Le destinazioni selezionabili sono gli oggetti celesti situati approssimativamente alla distanza nominale dal punto di partenza del salto: un guscio sferico centrato sulla posizione attuale della navicella, con una tolleranza radiale dell'ordine delle centinaia di anni luce.
+4. Il giocatore sceglie una delle destinazioni raggiungibili, determinando la direzione del salto. Il motore quantistico percorre la distanza nominale; i motori convenzionali coprono lo scarto necessario a raggiungere l'oggetto.
+5. Una volta raggiunto il corpo celeste, il giocatore affronta una domanda di fisica. Solo una risposta corretta permette di esplorare il corpo celeste e ricavarne risorse.
 
+- Indicando con d il risultato del dado, k il fattore di conversione, R = k × d il raggio nominale, Δ la tolleranza e D la distanza reale di un oggetto dalla posizione di partenza, il criterio geometrico è |D − R| ≤ Δ.
 - Il motore deve supportare dadi virtuali con numeri di facce differenti (per esempio D4, D5, D6 e D8). Le modalità di accesso ai dadi non sono ancora stabilite.
-- L'autonomia disponibile limita la distanza totale percorsa, compresi gli eventuali tratti a ritroso.
+- Il salto non è un budget di distanza spendibile liberamente: le destinazioni molto più vicine del raggio nominale non sono raggiungibili mediante quel salto.
 
 #### Esplorazione e potenziamenti
 - L'esplorazione di un corpo celeste permette di ottenere risorse.
 - Le risorse possono essere impiegate per costruire potenziamenti della navicella.
-- La capacità di anticipare informazioni sulle tappe successive può essere uno degli effetti dei potenziamenti.
+- Eventuali potenziamenti per anticipare informazioni sulle destinazioni sono da armonizzare con il nuovo modello di navigazione (vedi sezione 2.3).
 
 ## 2. Questioni da chiarire
 
@@ -66,13 +71,13 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - Quali informazioni e quali controlli sono disponibili al game master?
 
 ### 2.3 Navigazione e autonomia
-- Come si sceglie una direzione nello spazio tridimensionale? Le direzioni corrispondono a collegamenti tra corpi celesti, a rotte predefinite o a navigazione libera?
-- Come si determina quali corpi celesti vengono incontrati lungo una direzione scelta? In uno spazio tridimensionale continuo non è garantito che una direzione arbitraria passi per la posizione di un oggetto astronomico.
-- Come vengono selezionati, assegnati o sbloccati i diversi dadi? Calibrare il fattore di conversione (esempio non definitivo: 1.000 anni luce per punto) rispetto alla densità degli oggetti selezionati e alla durata desiderata della partita.
-- Che cosa succede se non si incontra alcun corpo celeste entro l'autonomia? È possibile concludere un turno nello spazio interstellare?
-- Il carburante non usato si perde a fine turno, si conserva oppure si gestisce in altro modo?
-- Dopo una risposta errata è possibile ripartire utilizzando l'autonomia residua oppure termina il turno? L'esplorazione può essere ritentata in un turno successivo?
-- Quali informazioni sono normalmente visibili nella mappa e quali sono invece scoperte soltanto durante il viaggio o mediante potenziamenti? Distinguere il catalogo reale sottostante dalle informazioni accessibili ai giocatori.
+- Come vengono selezionati, assegnati o sbloccati i diversi dadi? Calibrare il fattore di conversione (esempio non definitivo: 1.000 anni luce per punto) e la tolleranza radiale (ordine delle centinaia di anni luce) rispetto alla densità degli oggetti selezionati e alla durata desiderata della partita.
+- Come gestire un guscio sferico privo di destinazioni, anche ai margini della galassia?
+- La precedente possibilità di fermarsi lungo il viaggio, proseguire dopo un incontro o tornare indietro utilizzando il carburante residuo non è direttamente compatibile con un salto quantistico non interrompibile. Chiarire se e come queste possibilità sopravvivano attraverso i motori convenzionali o salti successivi.
+- Definire funzionamento, limiti e costi dei motori convenzionali; stabilire se la tolleranza sia simmetrica e se possa essere modificata dai potenziamenti.
+- Dopo una risposta errata termina il turno? L'esplorazione può essere ritentata in un turno successivo?
+- Quali informazioni sulle destinazioni nel guscio sono visibili prima della scelta e quali possono essere rivelate tramite potenziamenti? Armonizzare la precedente possibilità di sbirciare le tappe successive con il nuovo sistema.
+- Distinguere il catalogo reale sottostante dalle informazioni accessibili ai giocatori.
 
 ### 2.4 Esplorazione, risorse e potenziamenti
 - Selezione, difficoltà e valutazione delle domande di fisica.
