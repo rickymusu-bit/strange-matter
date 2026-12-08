@@ -103,6 +103,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 ### 2.6 Dati astronomici e implementazione
 
 #### Algoritmo incrementale della mappa (proposta del progettista da validare)
+- Secondo studio sperimentale: 90 grafi su 7.756 oggetti catalogati (HYG, NASA Exoplanet Archive, ATNF, BHXRB combinato, resti di supernova). La variante bilanciata con 150 nodi, D8, 1.000 al per punto e ±300 al raggiunge copertura media 99,05%; con 100 nodi e ±225 al raggiunge 97,53% e 3,99 alternative medie. La composizione rimane sbilanciata verso le pulsar. Parametri sperimentali, non regole confermate. [Relazione, codice e risultati](../experiments/map-generation/multicatalog-study.md).
 - Partire dal Sistema solare. Per ogni risultato possibile dei dadi, cercare nel catalogo gli oggetti entro il relativo guscio sferico, centrato sul nodo corrente, con raggio pari al risultato per il fattore di conversione (esempio 1.000 anni luce) e il margine di sicurezza previsto.
 - Selezionare alcuni candidati di ogni guscio, privilegiando la varietà delle categorie e l'interesse dei singoli oggetti; ripetere l'espansione dai nodi selezionati fino a raggiungere un numero target di corpi celesti.
 - Mantenere le coordinate astronomiche reali dei nodi catalogati; i nodi non catalogati possono essere generati proceduralmente secondo le regole già definite.
