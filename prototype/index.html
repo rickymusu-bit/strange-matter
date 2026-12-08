@@ -21,5 +21,11 @@
 <div id="notice" role="status"></div>
 </aside>
 </main>
-<script type="module" src="./app.mjs"></script>
+<script type="module">
+import('./app.mjs').catch(error=>{
+ const status=document.getElementById('load-status');
+ status.textContent='Impossibile caricare il motore 3D. Verifica la connessione a Internet e riprova.';
+ console.error(error);
+});
+</script>
 </body></html>
