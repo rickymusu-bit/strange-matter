@@ -80,7 +80,7 @@ function rebuild(){
   const origin=vec(state.position);
   for(const n of options){const geo=new THREE.BufferGeometry().setFromPoints([origin,vec(n.position)]);lines.add(new THREE.Line(geo,new THREE.LineBasicMaterial({color:COLORS[n.type]||0x85e3d2,transparent:true,opacity:.55,depthWrite:false})));}
   for(const r of [state.radius-state.tolerance,state.radius+state.tolerance]){
-   if(r<=0)continue;const geometry=new THREE.WireframeGeometry(new THREE.SphereGeometry(r*.001,18,12));
+   if(r<=0)continue;const surface=new THREE.SphereGeometry(r*.001,18,12);const geometry=new THREE.WireframeGeometry(surface);surface.dispose();
    const ring=new THREE.LineSegments(geometry,new THREE.LineBasicMaterial({color:0x91d9d4,transparent:true,opacity:.095,depthWrite:false}));ring.position.copy(origin);shells.add(ring);
   }
  }
@@ -93,7 +93,7 @@ function renderUI(){
   root.append(node('h2','', 'Motore quantistico'),node('p','','Scegli il dado e determina la distanza del prossimo salto.'));
   const d=node('div','dice');for(const n of DICE){const b=button('D'+n,()=>{dice=n;renderUI()});b.setAttribute('aria-pressed',String(dice===n));d.append(b)}root.append(d,button('Lancia il dado',()=>{if(busy)return;state=roll(state,dice);rebuild();renderUI();focus()},'primary'));
  }else if(state.phase==='choose'){
-  root.append(node('h2','', 'Scegli la rotta'),node('p','', 'D'+dice+' · risultato '+state.face+' · '+fmt(state.radius)+' ± '+fmt(state.tolerance)+' al'));
+  root.append(node('h2','', 'Scegli la rotta'),node('p','', 'D'+dice+' / risultato '+state.face+' / '+fmt(state.radius)+' ± '+fmt(state.tolerance)+' al'));
   if(state.options[0]?.kind==='void')root.append(node('p','warning','Nessun corpo celeste rilevato. Scegli una direzione nel vuoto.'));
   else if(state.lastVoid&&state.options[0]?.kind==='procedural')root.append(node('p','warning','Segnali non catalogati: destinazioni di recupero sperimentali.'));
   else if(state.options.length>5)root.append(node('p','warning','Guscio con '+state.options.length+' destinazioni: supera il limite desiderato di cinque.'));
