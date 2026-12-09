@@ -17,6 +17,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 
 ### 1.3 Obiettivo e struttura della partita
 - L'obiettivo delle spedizioni è trovare la strange matter e riportarla in salvo nel Sistema solare.
+- La prima fase è una caccia al tesoro: la posizione della fonte di strange matter è determinata casualmente dopo la generazione della mappa.
 - La partita si articola in due fasi con dinamiche differenti: andata e ricerca; ritorno.
 - In questa fase della progettazione si definisce soltanto l'andata e ricerca. Le dinamiche del ritorno e la condizione esatta di conclusione della partita sono ancora da definire.
 
@@ -31,6 +32,11 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - La navigazione si svolge mediante salti quantistici verso destinazioni poste in un guscio sferico, definito dal risultato del dado e centrato sulla posizione attuale della navicella.
 - Per la rappresentazione grafica si producono in anticipo asset tridimensionali di base, poi adattati rapidamente per rappresentare lo specifico corpo celeste raggiunto.
 - La scelta dei cataloghi, dei dati utilizzabili e della rappresentazione delle proprietà ignote resta aperta.
+
+#### Fonte della strange matter
+- Dopo la generazione della mappa galattica, inserire un unico corpo celeste immaginario, con un nome astronomicamente plausibile, in una posizione casuale non troppo vicina al Sistema solare.
+- Questo corpo celeste è la fonte della strange matter e deve avere una rappresentazione grafica distinta da quella di tutti gli altri oggetti.
+- L'inserimento deve essere compatibile con le regole del salto quantistico: la fonte deve essere raggiungibile attraverso il grafo di gioco. La soglia minima di distanza e il criterio di campionamento delle posizioni ammissibili restano da definire.
 
 ### 1.5 Tecnologia confermata
 - Three.js è la libreria scelta per la rappresentazione grafica tridimensionale nel browser.
@@ -95,7 +101,9 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - Se il sistema di carte viene mantenuto: modalità di pesca, composizione dei mazzi, limiti della mano, scarti, finestre di utilizzo e priorità tra effetti concorrenti.
 
 ### 2.5 Strange matter, ritorno e conclusione
-- Natura, quantità e distribuzione della strange matter; modalità di ricerca, individuazione, recupero e trasporto.
+- Natura e quantità della strange matter, modalità di individuazione, recupero e trasporto dalla fonte unica confermata.
+- Definire la distanza minima della fonte dal Sistema solare e l'eventuale distanza minima in numero di salti; verificare che l'inserimento mantenga la navigabilità e non introduca gusci con troppe destinazioni.
+- Stabilire quando la rappresentazione distintiva della fonte diventa visibile ai giocatori: mostrarne immediatamente posizione e aspetto sulla mappa globale potrebbe vanificare la componente di ricerca. Definire gli indizi e le abilità necessarie per individuarla.
 - Se il passaggio dalla ricerca al ritorno avviene separatamente per ogni equipaggio oppure per tutti contemporaneamente.
 - Regole della fase di ritorno, eventuale perdita o trasferimento della strange matter.
 - Condizione di fine partita, condizione di vittoria, durata, limiti temporali, turni finali e pareggi.
