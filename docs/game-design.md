@@ -1,25 +1,24 @@
 # Strange Matter — Documento di progettazione
 
-Documento in evoluzione. Le regole confermate sono distinte dalle questioni aperte; le proposte non approvate non costituiscono requisiti. In caso di modifica, prevale la decisione esplicita più recente. Le regole precedenti la cui compatibilità con il nuovo impianto è incerta sono conservate nella sezione 2, in attesa di chiarimento.
+Documento in evoluzione. Le regole confermate sono distinte dalle questioni aperte; le proposte non approvate non costituiscono requisiti. In caso di modifica, prevale la decisione esplicita più recente. La progettazione corrente è astratta: la lore di Strange Matter e le giustificazioni narrative precedenti sono sospese, non cancellate (sezione 4). Il nome del repository rimane invariato. Le denominazioni spaziali usate nel documento indicano i componenti meccanici o il prototipo attuale, non un vincolo narrativo definitivo.
 
 ## 1. Regole e requisiti confermati
 
-### 1.1 Identità e ambientazione
-- Gioco da tavolo digitale competitivo, utilizzabile da browser e destinato anche alle lezioni di fisica. È un progetto distinto da Labirinto, diventato un RPG roguelike con una componente trivia.
-- Ambientazione di fantascienza soft, in un futuro in cui l'umanità ha colonizzato il Sistema solare.
-- L'umanità è divisa in popoli che abitano pianeti, lune o insediamenti in orbita, tutti all'interno del Sistema solare.
-- I giocatori scelgono uno di questi popoli. I popoli partecipano a spedizioni con equipaggi diretti nella Via Lattea per cercare la strange matter e riportarla in salvo nel Sistema solare.
-- Grafica tridimensionale low-poly, con stelle, pianeti, corpi celesti e tecnologia spaziale. Non è richiesto un realismo scientifico rigoroso per la componente fantascientifica.
+### 1.1 Identità e metodo di progettazione
+- Gioco da tavolo digitale competitivo, utilizzabile da browser e destinato anche alle lezioni di fisica. È un progetto distinto da Labirinto.
+- Definire prima le meccaniche in astratto e solo in seguito attribuire loro un'ambientazione e motivazioni narrative. La lore della strange matter è sospesa.
+- Mantenere per ora il modello tridimensionale, la mappa astronomica e la base del Sistema solare come elementi del prototipo e del sistema di navigazione; il loro significato narrativo potrà essere ridefinito.
 
 ### 1.2 Partecipanti e dispositivi
 - Partita a turni tra un massimo di cinque squadre giocanti, con un dispositivo per squadra, più un dispositivo del docente nel ruolo di game master: massimo sei dispositivi complessivi.
 - Ogni squadra può vedere il terreno di gioco. La visibilità delle eventuali mani di carte, se il sistema di carte viene mantenuto, resta privata per ciascuna squadra.
 
 ### 1.3 Obiettivo e struttura della partita
-- L'obiettivo delle spedizioni è trovare la strange matter e riportarla in salvo nel Sistema solare.
-- La prima fase è una caccia al tesoro: la posizione della fonte di strange matter è determinata casualmente dopo la generazione della mappa.
-- La partita si articola in due fasi con dinamiche differenti: andata e ricerca; ritorno.
-- In questa fase della progettazione si definisce soltanto l'andata e ricerca. Le dinamiche del ritorno e la condizione esatta di conclusione della partita sono ancora da definire.
+- Esiste un unico oggetto di missione da trovare e consegnare alla base (il Sistema solare nella mappa attuale). La natura dell'oggetto non è ancora stabilita.
+- La partita comprende due fasi globali: ricerca dell'oggetto e ritorno/inseguimento.
+- Nella prima fase tutti gli equipaggi cercano l'oggetto, la cui posizione viene determinata casualmente dopo la generazione della mappa, mentre accumulano risorse e migliorano le proprie capacità.
+- Quando un equipaggio recupera e rimuove l'oggetto dalla sua sede originaria, inizia la seconda fase per tutti: il possessore deve riportarlo alla base; gli altri possono inseguirlo e tentare di sottrarglielo.
+- La consegna dell'oggetto alla base completa la missione e assegna un elevato bonus di punti all'equipaggio che lo consegna. La vittoria complessiva è determinata dal punteggio totale, che comprende anche risorse accumulate, artefatti, macchine costruite e ulteriori componenti ancora da definire. Il recupero non implica automaticamente il primo posto. La gestione esatta della chiusura della partita (immediata o a fine round, ecc.) resta aperta.
 
 ### 1.4 Mappa galattica
 - La mappa deve basarsi su un database di oggetti celesti reali della Via Lattea, utilizzandone identità e posizioni astronomiche reali.
@@ -29,45 +28,55 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - Nelle zone prive di destinazioni catalogate è possibile introdurre oggetti non catalogati, generati proceduralmente e appartenenti a categorie astronomiche fisicamente plausibili ma difficili da osservare o identificare a distanza. Le loro posizioni e proprietà individuali sono inventate per il gioco, non dati osservativi. Esempi indicati dal progettista: pianeti erranti (FFP, free-floating planets) e asteroidi interstellari.
 - Il sottoinsieme deve essere selezionato anche in funzione della navigabilità: ridurre la probabilità che un guscio sferico corrispondente a un possibile lancio del dado sia privo di destinazioni, senza alterare le posizioni reali degli oggetti.
 - Per ogni singola combinazione nodo-esito del dado, sono ugualmente accettabili da una a cinque destinazioni disponibili. Evitare i gusci vuoti e quelli con più di cinque destinazioni. Cinque è il massimo desiderato, non un valore medio da raggiungere. Resta valida la regola di recupero dal vuoto.
-- La navigazione si svolge mediante salti quantistici verso destinazioni poste in un guscio sferico, definito dal risultato del dado e centrato sulla posizione attuale della navicella.
+- La navigazione si svolge mediante salti verso destinazioni poste in un guscio sferico, definito dal risultato del dado e centrato sulla posizione attuale della navicella.
 - Per la rappresentazione grafica si producono in anticipo asset tridimensionali di base, poi adattati rapidamente per rappresentare lo specifico corpo celeste raggiunto.
 - La scelta dei cataloghi, dei dati utilizzabili e della rappresentazione delle proprietà ignote resta aperta.
 
-#### Fonte della strange matter
-- Dopo la generazione della mappa galattica, inserire un unico corpo celeste immaginario, con un nome astronomicamente plausibile, in una posizione casuale non troppo vicina al Sistema solare.
-- Questo corpo celeste è la fonte della strange matter e deve avere una rappresentazione grafica distinta da quella di tutti gli altri oggetti.
-- L'inserimento deve essere compatibile con le regole del salto quantistico: la fonte deve essere raggiungibile attraverso il grafo di gioco. La soglia minima di distanza e il criterio di campionamento delle posizioni ammissibili restano da definire.
+#### Posizione dell'oggetto di missione
+- Dopo la generazione della mappa, collocare l'oggetto unico in una posizione casuale sufficientemente lontana dalla base, raggiungibile mediante le regole del salto.
+- La posizione esatta non è comunicata ai giocatori durante la ricerca; le indicazioni direzionali provengono dal rilevatore (sezione 1.7).
+- La rappresentazione distintiva e la natura del luogo che ospita l'oggetto non sono più vincoli narrativi confermati. L'eventuale inserimento di un nuovo nodo, anziché utilizzare un nodo esistente, resta da decidere.
 
 ### 1.5 Tecnologia confermata
 - Three.js è la libreria scelta per la rappresentazione grafica tridimensionale nel browser.
 
 ### 1.6 Fase di andata e ricerca
 
-#### Motore a entanglement quantistico (ambientazione)
-- Le navicelle dispongono di uno speciale motore in entanglement quantistico con i dadi. Nel racconto del gioco, il lancio del dado costituisce una misurazione quantistica che determina la ramificazione in un universo parallelo nel quale il motore dispone dell'autonomia corrispondente al risultato.
-- Questa è una tecnologia immaginaria di fantascienza soft, da descrivere nella guida del gioco senza presentarla come una conseguenza accertata della fisica reale.
-- Una volta attivato, il motore quantistico non può essere fermato prima di aver completato il salto.
-- I motori convenzionali della navicella consentono di coprire lo scarto residuo, dell'ordine delle centinaia di anni luce, tra il punto di arrivo del salto e un corpo celeste.
+#### Modello astratto del salto
+- Un salto ha raggio nominale determinato dal lancio del dado; non può essere interrotto per fermarsi a distanze arbitrarie.
+- La tolleranza radiale permette di raggiungere destinazioni vicine alla superficie sferica nominale. La spiegazione narrativa precedente è sospesa.
 
 #### Turno e navigazione
 1. Il giocatore lancia un dado.
-2. Il risultato, moltiplicato per un fattore di conversione, determina il raggio nominale del salto quantistico, espresso in anni luce (esempio non definitivo: 1.000 anni luce per punto del dado).
+2. Il risultato, moltiplicato per un fattore di conversione, determina il raggio nominale del salto, espresso in anni luce nella mappa attuale (esempio non definitivo: 1.000 anni luce per punto del dado).
 3. Le destinazioni selezionabili sono gli oggetti celesti situati approssimativamente alla distanza nominale dal punto di partenza del salto: un guscio sferico centrato sulla posizione attuale della navicella, con una tolleranza radiale dell'ordine delle centinaia di anni luce.
-4. Il giocatore sceglie la direzione del salto sulla base degli indizi disponibili nel gioco, che dipendono dalle abilità della navicella. Quando sono disponibili destinazioni raggiungibili, la scelta conduce a una di esse; il motore quantistico percorre la distanza nominale e i motori convenzionali coprono lo scarto necessario a raggiungere l'oggetto.
+4. Il giocatore sceglie una destinazione raggiungibile in base alle indicazioni direzionali del proprio rilevatore e alle informazioni disponibili. Il salto rispetta il raggio nominale e la tolleranza stabilita.
 5. Una volta raggiunto il corpo celeste, il giocatore affronta una domanda di fisica. Solo una risposta corretta permette di esplorare il corpo celeste e ricavarne risorse.
-- Giustificazione narrativa delle domande: il computer di bordo, prima di autorizzare la raccolta di campioni sul corpo celeste, verifica che chi richiede l'accesso sia uno scienziato. Pone una domanda di fisica come verifica delle competenze, analoga a un CAPTCHA; la risposta corretta autorizza la raccolta.
+- La verifica delle competenze mediante domande di fisica resta una meccanica confermata; la sua giustificazione narrativa sarà definita successivamente.
 - Se il guscio sferico non contiene alcuna destinazione, la navicella finisce nel vuoto cosmico nella direzione scelta dal giocatore. Il turno corrente termina senza esplorazione; non si perde il turno successivo.
 - Al turno successivo il giocatore lancia normalmente un dado e può effettuare un nuovo salto dalla posizione raggiunta nel vuoto, scegliendo in funzione del risultato e degli indizi disponibili.
 - Non sono ammessi due salti consecutivi nel vuoto cosmico per la stessa navicella. Il meccanismo che garantisce questa regola è ancora da definire.
 
 - Indicando con d il risultato del dado, k il fattore di conversione, R = k × d il raggio nominale, Δ la tolleranza e D la distanza reale di un oggetto dalla posizione di partenza, il criterio geometrico è |D − R| ≤ Δ.
-- Il motore deve supportare dadi virtuali con numeri di facce differenti (per esempio D4, D5, D6 e D8). Le modalità di accesso ai dadi non sono ancora stabilite.
+- Il motore di gioco supporta dadi virtuali con diversi numeri di facce (per esempio D4, D5, D6 e D8). Tutti iniziano con lo stesso dado base; i dadi successivi si ottengono mediante potenziamenti acquistati o costruiti usando le risorse accumulate. La progressione non è gratuita. Il dado iniziale, i costi e le modalità di utilizzo dei dadi sbloccati restano da stabilire.
 - Il salto non è un budget di distanza spendibile liberamente: le destinazioni molto più vicine del raggio nominale non sono raggiungibili mediante quel salto.
 
 #### Esplorazione e potenziamenti
 - L'esplorazione di un corpo celeste permette di ottenere risorse.
 - Le risorse possono essere impiegate per costruire potenziamenti della navicella.
-- Gli indizi per la scelta della direzione dipendono dalle abilità della navicella; natura, dettaglio e modalità di acquisizione di tali abilità sono da definire.
+- Le risorse consentono, tra gli altri potenziamenti, di migliorare il rilevatore direzionale e il sistema di salto (dadi).
+
+### 1.7 Rilevatore direzionale e progressione
+- Durante la ricerca ogni equipaggio dispone di un rilevatore (radar/telescopio nel prototipo), che fornisce un'indicazione approssimativa della direzione dell'oggetto di missione rispetto alla posizione corrente.
+- Inizialmente il rilevatore è molto rumoroso e impreciso: l'indicazione è diffusa e non permette di conoscere subito la direzione esatta. Non deve rivelare le coordinate o il nome della destinazione che contiene l'oggetto.
+- Accumulando risorse si possono ottenere potenziamenti del rilevatore che rendono progressivamente più precisa l'indicazione direzionale. Il modello matematico del rumore e i livelli di precisione sono requisiti di implementazione da definire e collaudare.
+- Separatamente, le risorse permettono di ottenere dadi migliorati, modificando le possibilità di salto. La motivazione di un upgrade del motore resta una denominazione provvisoria, da adattare alla lore definitiva.
+
+### 1.8 Ritorno e inseguimento
+- Dopo la rimozione dell'oggetto dalla sede originaria, esso produce un segnale molto forte. Tutti gli equipaggi conoscono la direzione esatta dell'oggetto, indipendentemente dal livello del loro rilevatore.
+- Il segnale segue la posizione effettiva dell'oggetto, anche quando cambia possessore. La regola conferma una direzione precisa, non necessariamente la distanza o le coordinate.
+- Il possessore deve raggiungere la base il prima possibile e proteggersi dal furto; gli altri possono raggiungerlo e tentare di sottrargli l'oggetto. La modalità concreta di furto non è ancora stabilita.
+- Il bonus di consegna spetta a chi porta effettivamente l'oggetto alla base, anche se non è chi lo ha trovato per primo.
 
 ## 2. Questioni da chiarire
 
@@ -75,21 +84,22 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - Il precedente tabellone a percorso chiuso, suddiviso in caselle con loop, dislivelli e sovrapposizioni, non è direttamente conciliabile con la nuova navigazione per direzioni su una mappa basata sulle posizioni reali dei corpi celesti. Occorre stabilire se abbandonarlo oppure mantenerne alcuni elementi.
 - La precedente ricompensa delle risposte corrette era costituita da carte private giocabili al bisogno; ora la risposta corretta abilita l'esplorazione e l'ottenimento di risorse per potenziare la navicella. Occorre stabilire se carte e risorse coesistano o se il sistema di potenziamenti sostituisca le carte. Se mantenute, le carte devono avere temi ed effetti coerenti con l'ambientazione spaziale e le mani restano private.
 - In precedenza le caselle avevano effetti positivi o negativi, nascosti fino alla risposta. Occorre stabilire se questi effetti esistano ancora in corrispondenza dei corpi celesti e come interagiscano con il requisito della risposta corretta.
-- La precedente condizione di vittoria era la somma del valore scientifico dei campioni consegnati e valutati alla base. Occorre chiarire se rimanga valida, se sia subordinata al recupero della strange matter oppure se venga sostituita da una nuova condizione di vittoria.
-- La precedente regola della distruzione della navicella prevedeva la perdita dei campioni a bordo senza eliminazione del giocatore. La regola resta da armonizzare con la nuova struttura in due fasi, con le risorse e con il trasporto della strange matter.
+- Il precedente criterio di vittoria basato unicamente sul valore dei campioni scientifici è superato dal punteggio composito (sezione 1.3).
+- La precedente regola della distruzione della navicella prevedeva la perdita dei campioni a bordo senza eliminazione del giocatore. Resta da armonizzare con le risorse, i potenziamenti e il possesso dell'oggetto di missione.
 
-### 2.2 Popoli, equipaggi e game master
-- Quali sono i popoli selezionabili e quali sono le loro caratteristiche? Sono selezionabili da più squadre?
-- Ogni popolo dispone di un equipaggio distinto? Le spedizioni partono dallo stesso luogo oppure dai rispettivi insediamenti?
+### 2.2 Equipaggi e game master
+- Eventuali fazioni, differenziazioni iniziali degli equipaggi e loro giustificazione narrativa sono sospese. Le regole della dotazione iniziale comune dei dadi restano confermate.
+- Definire le posizioni iniziali degli equipaggi e le eventuali differenze meccaniche di partenza.
 - Quali informazioni e quali controlli sono disponibili al game master?
 
 ### 2.3 Navigazione e autonomia
-- Come vengono selezionati, assegnati o sbloccati i diversi dadi? Calibrare il fattore di conversione (esempio non definitivo: 1.000 anni luce per punto) e la tolleranza radiale (ordine delle centinaia di anni luce) rispetto alla densità degli oggetti selezionati e alla durata desiderata della partita.
+- Definire il dado base, la sequenza e il costo degli upgrade, e se un dado nuovo sostituisca il precedente o si aggiunga ai dadi tra cui scegliere. Calibrare il fattore di conversione e la tolleranza rispetto a densità della mappa e durata della partita. Verificare che ogni livello di dado consenta una navigazione significativa, compreso il ritorno alla base: la connettività del grafo D8 non garantisce quella del dado iniziale.
 - Definire il meccanismo che impedisce due salti consecutivi nel vuoto, anche quando il nuovo lancio genera un guscio senza oggetti selezionati. Le destinazioni di ripiego possono includere oggetti non catalogati generati proceduralmente, in particolare pianeti erranti (FFP) e asteroidi interstellari. Chiarire se il ripiego si applichi già al primo guscio vuoto o soltanto al successivo e se l'estrazione richieda la consueta risposta corretta. Ulteriori categorie proposte, non ancora approvate: comete e planetesimi interstellari, nane brune fredde, nane bianche fredde, buchi neri isolati e stelle di neutroni inattive. I pianeti erranti non sono intrinsecamente inosservabili: alcuni sono rilevabili tramite microlensing gravitazionale o osservazioni infrarosse; la distinzione rilevante è tra oggetti catalogati e non catalogati.
-- La precedente possibilità di fermarsi lungo il viaggio, proseguire dopo un incontro o tornare indietro utilizzando il carburante residuo non è direttamente compatibile con un salto quantistico non interrompibile. Chiarire se e come queste possibilità sopravvivano attraverso i motori convenzionali o salti successivi.
-- Definire funzionamento, limiti e costi dei motori convenzionali; stabilire se la tolleranza sia simmetrica e se possa essere modificata dai potenziamenti.
+- Il precedente modello di viaggio interrompibile e carburante residuo è superato dal salto a distanza nominale; eventuali meccaniche aggiuntive di movimento restano da definire.
+- Stabilire se la tolleranza sia simmetrica e se possa essere modificata dai potenziamenti.
 - Dopo una risposta errata termina il turno? L'esplorazione può essere ritentata in un turno successivo?
-- Definire gli indizi associati alle direzioni, le abilità della navicella che li rendono disponibili e il grado di conoscenza delle destinazioni prima del salto. Armonizzare la precedente possibilità di sbirciare le tappe successive con il nuovo sistema.
+- Definire modello di rumore del rilevatore, livelli di precisione, costi e visualizzazione; decidere quando aggiornare le misure e se più misure possano essere combinate. Misure indipendenti ripetibili dalla stessa posizione potrebbero essere mediate per aggirare gli upgrade; triangolare da posizioni diverse potrebbe essere una strategia voluta oppure un problema di bilanciamento.
+- Stabilire quali altre informazioni sulle destinazioni sono visibili prima del salto, senza rivelare la posizione esatta dell'oggetto durante la ricerca.
 - Distinguere il catalogo reale sottostante dalle informazioni accessibili ai giocatori.
 
 ### 2.4 Esplorazione, risorse e potenziamenti
@@ -100,15 +110,14 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - Eventuali danni, riparazioni, distruzione, rientro in gioco e perdita di risorse o potenziamenti.
 - Se il sistema di carte viene mantenuto: modalità di pesca, composizione dei mazzi, limiti della mano, scarti, finestre di utilizzo e priorità tra effetti concorrenti.
 
-### 2.5 Strange matter, ritorno e conclusione
-- Natura e quantità della strange matter, modalità di individuazione, recupero e trasporto dalla fonte unica confermata.
-- Definire la distanza minima della fonte dal Sistema solare e l'eventuale distanza minima in numero di salti; verificare che l'inserimento mantenga la navigabilità e non introduca gusci con troppe destinazioni.
-- Stabilire quando la rappresentazione distintiva della fonte diventa visibile ai giocatori: mostrarne immediatamente posizione e aspetto sulla mappa globale potrebbe vanificare la componente di ricerca. Definire gli indizi e le abilità necessarie per individuarla.
-- Se il passaggio dalla ricerca al ritorno avviene separatamente per ogni equipaggio oppure per tutti contemporaneamente.
-- Regole della fase di ritorno, eventuale perdita o trasferimento della strange matter.
-- Condizione di fine partita, condizione di vittoria, durata, limiti temporali, turni finali e pareggi.
-- Se vengono mantenuti i campioni scientifici come componente distinta: tipologie, valori, informazioni disponibili prima della valutazione, modalità di consegna e valutazione.
-- Eventuali risorse economiche e loro funzione.
+### 2.5 Oggetto, inseguimento, ritorno e conclusione
+- Definire distanza minima dell'oggetto dalla base, eventuale numero minimo di salti, collocazione su nodo esistente o aggiuntivo; verificare la raggiungibilità con i diversi dadi e la possibilità di raggiungerlo senza un vantaggio eccessivo iniziale.
+- Stabilire le condizioni di recupero dell'oggetto (incluso se richieda una risposta corretta), il momento esatto in cui si attiva il segnale e le informazioni aggiuntive eventualmente rivelate oltre alla direzione.
+- Definire come raggiungere un altro equipaggio (coincidenza di nodo, distanza, intercettazione durante il movimento ecc.), come tentare il furto, risolvere difese, contese e cambi di possessore, e cosa accade se il possessore viene distrutto o perde l'oggetto. Il modello di salto discreto potrebbe rendere l'intercettazione difficile senza regole dedicate.
+- Stabilire come il possessore rientra alla base (arrivo esatto o altra condizione) e se le regole di salto e di progressione cambiano nella seconda fase.
+- Definire la chiusura della partita dopo la consegna, durata, limiti temporali, turni finali e pareggi.
+- Definire le categorie di punteggio, i valori relativi (in particolare il bonus di consegna), la valutazione di risorse, artefatti e macchine, e se si contino solo le risorse residue oppure anche quelle spese in potenziamenti. Evitare doppi conteggi non intenzionali. L'obiettivo di consegna e la vittoria a punti sono distinti; il peso del bonus dovrà renderli coerenti.
+- Eventuali campioni scientifici, crediti e ulteriori risorse: ruolo e valutazione ancora da definire.
 
 ### 2.6 Dati astronomici e implementazione
 
@@ -136,6 +145,7 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - Definire scala della mappa e rappresentazione delle proprietà mancanti o incerte, distinguendo dati reali da elementi inventati per il gioco. Definire inoltre la distribuzione, le categorie, le proprietà e la persistenza degli oggetti non catalogati generati nelle zone vuote.
 - Definire le categorie di asset di base, i parametri grafici adattabili e la procedura di generazione delle varianti.
 - Architettura multiplayer e resto dello stack tecnologico non ancora approvati; Three.js è già confermato per la grafica 3D.
+- Requisiti di implementazione da affrontare: rilevatore con rumore e precisione progressiva, progressione dei dadi a risorse, oggetto di missione con stato e possessore, transizione globale dalla ricerca all'inseguimento, segnale direzionale esatto e calcolo finale dei punti. Non esporre al client durante la ricerca le coordinate segrete o dati da cui siano ricavabili direttamente. Il prototipo precedente ha dadi liberamente selezionabili e non implementa queste nuove regole.
 
 ## 3. Metodo di progettazione
 
@@ -144,3 +154,11 @@ Documento in evoluzione. Le regole confermate sono distinte dalle questioni aper
 - Segnalare le incongruenze quando emergono senza decidere autonomamente come risolverle.
 - Fornire consigli e proposte solo su richiesta; mantenere le risposte concise e senza elaborazioni non richieste.
 - Aggiornare questo documento con il versionamento nativo di Git, senza numeri di versione nel nome del file.
+
+## 4. Lore sospesa (archivio, non requisiti correnti)
+
+- Futuro di fantascienza soft: umanità divisa in popoli residenti su pianeti, lune e insediamenti orbitali del Sistema solare; spedizioni galattiche per recuperare la strange matter. Grafica low-poly con corpi celesti e tecnologia spaziale.
+- L'oggetto di missione era la strange matter, proveniente da un corpo celeste immaginario con nome astronomicamente plausibile e aspetto distintivo; questa caratterizzazione non è più confermata.
+- Il motore immaginario era in entanglement con il dado: il lancio era narrato come misurazione quantistica con ramificazione in un universo parallelo e autonomia corrispondente al risultato; motori convenzionali coprivano lo scarto radiale. Non è un'applicazione reale della fisica quantistica.
+- Il computer di bordo verificava le competenze dello scienziato prima di autorizzare la raccolta, tramite una domanda di fisica analoga a un CAPTCHA. La giustificazione resta archiviata; il trivia continua a essere una meccanica confermata.
+- Le motivazioni narrative saranno definite solo dopo la progettazione astratta. Il prototipo Three.js attuale non viene riscritto per questa sola sospensione della lore.
