@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strange Matter — Navigazione</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header><div class="brand">STRANGE <span>MATTER</span></div><div class="header-right"><span class="prototype-tag">PROTOTIPO</span><button id="restart" class="quiet">Ricomincia</button></div></header>
+<main>
+<section id="viewport" aria-label="Mappa galattica tridimensionale">
+<div id="canvas-host"></div>
+<div class="map-top"><div><p class="eyebrow">NAVIGAZIONE</p><h1 id="location">Sistema solare</h1></div><div class="map-actions"><button id="focus" class="quiet">Navicella</button><button id="overview" class="quiet">Panoramica</button></div></div>
+<div class="map-bottom"><div id="legend"></div><p>Trascina per ruotare / Scorri o pizzica per ingrandire</p></div>
+<div id="load-status" role="status">Caricamento della mappa…</div>
+</section>
+<aside aria-label="Console di bordo">
+<div class="stats"><div><span>Turno</span><strong id="turn">1</strong></div><div><span>Campioni</span><strong id="samples">0</strong></div><div><span>Salto</span><strong id="jump">—</strong></div></div>
+<section id="controls" aria-live="polite"></section>
+<div id="notice" role="status"></div>
+</aside>
+</main>
+<script type="module">
+import('./app.mjs').catch(error=>{
+ const status=document.getElementById('load-status');
+ status.textContent='Impossibile caricare il motore 3D. Verifica la connessione a Internet e riprova.';
+ console.error(error);
+});
+</script>
+</body></html>
